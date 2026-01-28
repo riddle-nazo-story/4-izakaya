@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <title>居酒屋しらぬん｜公式案内</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- フォント -->
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;600&family=Shippori+Mincho&display=swap" rel="stylesheet">
+
+  <style>
+    :root{
+      --bg:#0e0f12;
+      --panel:#171920;
+      --accent:#c9a24d;
+      --text:#e8e8e8;
+      --muted:#9aa0a6;
+    }
+
+    *{ box-sizing:border-box }
+
+    body{
+      margin:0;
+      background:
+        radial-gradient(circle at top, #1c1f29 0%, #0e0f12 70%);
+      font-family:"Noto Sans JP", sans-serif;
+      color:var(--text);
+      min-height:100vh;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+    }
+
+    .card{
+      width:100%;
+      max-width:420px;
+      background:var(--panel);
+      border:1px solid rgba(255,255,255,0.06);
+      border-radius:14px;
+      padding:32px 28px;
+      box-shadow:0 20px 40px rgba(0,0,0,0.5);
+      text-align:center;
+    }
+
+    h1{
+      font-family:"Shippori Mincho", serif;
+      font-size:22px;
+      letter-spacing:0.08em;
+      margin:0 0 12px;
+    }
+
+    .subtitle{
+      font-size:13px;
+      color:var(--muted);
+      margin-bottom:28px;
+    }
+
+    .notice{
+      font-size:14px;
+      line-height:1.8;
+      margin-bottom:32px;
+    }
+
+    .notice span{
+      color:var(--accent);
+      font-weight:600;
+    }
+
+    button{
+      width:100%;
+      padding:14px 0;
+      font-size:15px;
+      letter-spacing:0.15em;
+      background:linear-gradient(135deg, #d6b15a, #b18a2e);
+      color:#1a1a1a;
+      border:none;
+      border-radius:999px;
+      cursor:pointer;
+      transition:transform .15s ease, box-shadow .15s ease, filter .15s ease;
+      box-shadow:0 8px 18px rgba(0,0,0,0.4);
+    }
+
+    button:hover{
+      transform:translateY(-1px);
+      filter:brightness(1.05);
+      box-shadow:0 12px 24px rgba(0,0,0,0.6);
+    }
+
+    .footer{
+      margin-top:24px;
+      font-size:11px;
+      color:#6f7680;
+    }
+
+    .glitch{
+      opacity:0.85;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="card">
+    <h1 class="glitch">居酒屋しらぬん</h1>
+    <div class="subtitle">OFFICIAL INFORMATION</div>
+
+    <div class="notice">
+      この先は <span>居酒屋しらぬん 公式ページ</span> へ移動します。<br>
+      ※本ページは「とあるホテルの秘密」内で使用される<br>
+      フィクションコンテンツです。
+    </div>
+
+    <button onclick="location.href='https://izakaya-shiranun.jimdofree.com/'">
+      公式ページへ進む
+    </button>
+
+    <div class="footer">
+      THE BLUE HORIZON TOKYO / INTERNAL LINK
+    </div>
+  </div>
+
+</body>
+</html>
